@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -294,6 +293,85 @@ box-shadow:0 12px 35px rgba(56,189,248,0.15);
 border-color:#38bdf8;
 }
 
+/* ================= FEATURED PROJECT ================= */
+.featured-project{
+display:grid;
+grid-template-columns:1.05fr 0.95fr;
+gap:24px;
+align-items:center;
+padding:22px;
+margin-bottom:28px;
+background:linear-gradient(135deg,rgba(15,23,42,0.96),rgba(8,47,73,0.72));
+border:1px solid rgba(56,189,248,0.38);
+border-radius:16px;
+box-shadow:0 12px 40px rgba(0,0,0,0.3);
+}
+
+.featured-project:hover{
+border-color:#38bdf8;
+box-shadow:0 16px 45px rgba(56,189,248,0.13);
+}
+
+.featured-project img{
+width:100%;
+display:block;
+border-radius:12px;
+border:1px solid rgba(56,189,248,0.25);
+}
+
+.featured-label{
+display:inline-block;
+color:#22c55e;
+font-size:11px;
+font-weight:600;
+letter-spacing:1.5px;
+margin-bottom:10px;
+}
+
+.featured-copy h3{
+font-family:Orbitron;
+font-size:1.55rem;
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.featured-copy p{
+color:#cbd5e1;
+font-size:14px;
+margin-bottom:15px;
+}
+
+.featured-features{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:9px;
+margin:16px 0;
+}
+
+.featured-features span{
+font-size:12px;
+color:#cbd5e1;
+}
+
+.featured-features i{
+color:#38bdf8;
+margin-right:6px;
+}
+
+.featured-project .btn{
+margin:8px 0 0;
+}
+
+@media(max-width:768px){
+.featured-project{
+grid-template-columns:1fr;
+padding:16px;
+}
+.featured-copy h3{
+font-size:1.3rem;
+}
+}
+
 /* ================= CONTACT ================= */
 .contact-box{
 background:rgba(15,23,42,0.6);
@@ -450,38 +528,39 @@ Strong focus on building secure systems, analyzing cyber threats, and applying f
 
 <section id="projects">
 <div class="chapter"><h2>Projects</h2></div>
-<div class="grid">
 
-<div class="card">
-<h3>Kioptrix</h3>
-<p>Linux exploitation</p>
+<!-- FEATURED PROJECT -->
+<div class="featured-project">
+<div>
+<img src="autoservicespro-preview.png" alt="AutoServicesPro vehicle servicing and garage management dashboard">
 </div>
 
-<div class="card">
-<h3>Brainpan</h3>
-<p>Buffer overflow</p>
-</div>
-
-<div class="card">
-<h3>GoldenEye</h3>
-<p>Web attacks</p>
-</div>
-
-<div class="card">
+<div class="featured-copy">
+<span class="featured-label">FEATURED PROJECT · SOFTWARE DEVELOPMENT</span>
 <h3><i class="fas fa-car"></i> AutoServicesPro</h3>
 <p>
-A vehicle servicing and garage management system designed
-to streamline garage operations, vehicle service records,
-maintenance tracking, and customer service management.
+A vehicle servicing and garage management system built to help garages organize vehicle records, monitor servicing activities, track maintenance and manage customer service information.
 </p>
-<a class="btn"
-href="https://autoservicespro.netlify.app"
-target="_blank"
-rel="noopener noreferrer">
-<i class="fas fa-external-link-alt"></i> Explore Project
-</a>
+
+<div class="featured-features">
+<span><i class="fas fa-car"></i> Vehicle records</span>
+<span><i class="fas fa-tools"></i> Service history</span>
+<span><i class="fas fa-bell"></i> Maintenance reminders</span>
+<span><i class="fas fa-chart-line"></i> Cost tracking</span>
+<span><i class="fas fa-file-alt"></i> Printable reports</span>
+<span><i class="fas fa-users"></i> Customer details</span>
 </div>
 
+<a class="btn" href="https://autoservicespro.netlify.app" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-external-link-alt"></i> Explore Live Project
+</a>
+</div>
+</div>
+
+<div class="grid">
+<div class="card"><h3>Kioptrix</h3><p>Linux exploitation</p></div>
+<div class="card"><h3>Brainpan</h3><p>Buffer overflow</p></div>
+<div class="card"><h3>GoldenEye</h3><p>Web attacks</p></div>
 </div>
 </section>
 
